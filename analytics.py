@@ -6,7 +6,8 @@ import statsmodels.formula.api as smf
 from scipy.stats import binomtest
 from sklearn.metrics import mean_absolute_error, mean_poisson_deviance
 
-DATA = Path(__file__).parent /
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / 'data' if (ROOT / 'data' / 'quotes.csv').is_file() else ROOT
 CR = 10_000_000
 BANDS = ['Below 5%', '5-10%', '10-15%', '15%+']
 FORMULA = 'units_ordered ~ log_price_ratio + C(product_id) + C(segment) + C(month)'
