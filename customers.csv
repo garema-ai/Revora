@@ -1,0 +1,181 @@
+customer_id,segment,region,industry,account_age_years
+C001,SME,West,Automotive,1
+C002,Mid-market,West,Logistics,1
+C003,Integrator,South,Logistics,3
+C004,SME,South,Automotive,9
+C005,Enterprise,West,Industrial manufacturing,5
+C006,Integrator,West,Automotive,8
+C007,SME,South,Industrial manufacturing,5
+C008,SME,North,Automotive,2
+C009,Enterprise,West,Food and beverage,4
+C010,Mid-market,South,Industrial manufacturing,1
+C011,Mid-market,East,Industrial manufacturing,8
+C012,Integrator,North,Food and beverage,2
+C013,SME,North,Logistics,4
+C014,SME,West,Industrial manufacturing,10
+C015,Mid-market,North,Electronics,6
+C016,Enterprise,North,Industrial manufacturing,5
+C017,SME,South,Industrial manufacturing,6
+C018,Enterprise,West,Electronics,8
+C019,SME,North,Industrial manufacturing,3
+C020,SME,South,Logistics,7
+C021,SME,West,Logistics,9
+C022,Mid-market,East,Industrial manufacturing,6
+C023,Integrator,South,Industrial manufacturing,5
+C024,Integrator,North,Electronics,2
+C025,SME,North,Industrial manufacturing,3
+C026,Enterprise,North,Electronics,10
+C027,Mid-market,North,Food and beverage,6
+C028,Enterprise,West,Electronics,4
+C029,Enterprise,North,Electronics,5
+C030,SME,South,Automotive,6
+C031,SME,West,Logistics,6
+C032,Integrator,South,Automotive,7
+C033,Mid-market,North,Automotive,3
+C034,Mid-market,West,Logistics,7
+C035,Mid-market,West,Food and beverage,5
+C036,Enterprise,West,Food and beverage,10
+C037,Enterprise,North,Industrial manufacturing,2
+C038,Mid-market,North,Electronics,2
+C039,Enterprise,East,Automotive,5
+C040,SME,South,Industrial manufacturing,6
+C041,Mid-market,South,Automotive,7
+C042,SME,South,Food and beverage,5
+C043,SME,West,Logistics,10
+C044,Mid-market,East,Logistics,5
+C045,SME,South,Electronics,2
+C046,SME,East,Industrial manufacturing,2
+C047,Mid-market,North,Industrial manufacturing,10
+C048,Mid-market,South,Food and beverage,2
+C049,SME,West,Automotive,10
+C050,Enterprise,North,Electronics,3
+C051,Enterprise,North,Industrial manufacturing,1
+C052,Enterprise,South,Logistics,4
+C053,SME,East,Automotive,7
+C054,SME,South,Industrial manufacturing,5
+C055,SME,East,Logistics,8
+C056,SME,West,Logistics,7
+C057,Mid-market,South,Food and beverage,5
+C058,SME,West,Automotive,7
+C059,Enterprise,North,Electronics,10
+C060,Enterprise,North,Logistics,5
+C061,SME,West,Logistics,2
+C062,Mid-market,West,Industrial manufacturing,5
+C063,SME,North,Automotive,9
+C064,SME,South,Automotive,3
+C065,SME,West,Food and beverage,10
+C066,SME,West,Food and beverage,6
+C067,SME,West,Automotive,7
+C068,Mid-market,South,Industrial manufacturing,4
+C069,Enterprise,South,Food and beverage,10
+C070,Mid-market,South,Automotive,1
+C071,Enterprise,West,Automotive,3
+C072,Mid-market,West,Food and beverage,5
+C073,Integrator,South,Industrial manufacturing,5
+C074,Mid-market,North,Logistics,5
+C075,Enterprise,North,Food and beverage,2
+C076,Mid-market,West,Electronics,3
+C077,Mid-market,West,Logistics,1
+C078,SME,North,Food and beverage,6
+C079,SME,North,Electronics,4
+C080,SME,South,Food and beverage,6
+C081,SME,North,Automotive,6
+C082,Mid-market,West,Electronics,8
+C083,SME,South,Food and beverage,6
+C084,Enterprise,North,Logistics,7
+C085,Enterprise,East,Industrial manufacturing,6
+C086,Enterprise,North,Industrial manufacturing,7
+C087,SME,South,Food and beverage,7
+C088,Mid-market,North,Automotive,4
+C089,Enterprise,North,Electronics,3
+C090,Mid-market,North,Logistics,8
+C091,Enterprise,North,Automotive,4
+C092,SME,North,Logistics,6
+C093,Mid-market,North,Industrial manufacturing,2
+C094,Mid-market,South,Electronics,5
+C095,Mid-market,West,Industrial manufacturing,6
+C096,SME,South,Logistics,7
+C097,Mid-market,South,Automotive,6
+C098,Enterprise,South,Automotive,4
+C099,Enterprise,West,Industrial manufacturing,10
+C100,Integrator,West,Logistics,6
+C101,Integrator,North,Automotive,9
+C102,SME,North,Industrial manufacturing,8
+C103,Mid-market,North,Automotive,6
+C104,Integrator,North,Industrial manufacturing,9
+C105,SME,South,Industrial manufacturing,2
+C106,SME,South,Automotive,10
+C107,Mid-market,North,Industrial manufacturing,9
+C108,Mid-market,South,Logistics,6
+C109,Enterprise,South,Logistics,8
+C110,Integrator,North,Automotive,6
+C111,Mid-market,West,Electronics,3
+C112,Enterprise,North,Electronics,8
+C113,Mid-market,East,Food and beverage,3
+C114,SME,North,Automotive,4
+C115,Enterprise,West,Logistics,6
+C116,Integrator,East,Industrial manufacturing,9
+C117,SME,East,Logistics,4
+C118,SME,West,Automotive,5
+C119,Mid-market,West,Automotive,1
+C120,SME,West,Logistics,2
+C121,SME,West,Electronics,1
+C122,SME,North,Industrial manufacturing,1
+C123,Enterprise,South,Logistics,9
+C124,Mid-market,South,Automotive,9
+C125,Enterprise,West,Automotive,9
+C126,Mid-market,South,Automotive,1
+C127,Mid-market,South,Automotive,1
+C128,Enterprise,West,Automotive,3
+C129,Enterprise,South,Logistics,6
+C130,SME,North,Industrial manufacturing,4
+C131,Enterprise,South,Logistics,5
+C132,Integrator,South,Logistics,2
+C133,SME,North,Logistics,8
+C134,Mid-market,South,Electronics,4
+C135,SME,South,Electronics,1
+C136,Enterprise,South,Logistics,8
+C137,Integrator,South,Electronics,10
+C138,Mid-market,West,Automotive,1
+C139,SME,South,Industrial manufacturing,5
+C140,Enterprise,East,Logistics,9
+C141,Mid-market,East,Logistics,8
+C142,Mid-market,South,Logistics,9
+C143,Integrator,South,Automotive,5
+C144,SME,South,Industrial manufacturing,4
+C145,Mid-market,West,Logistics,8
+C146,Mid-market,West,Industrial manufacturing,2
+C147,Mid-market,West,Logistics,3
+C148,Mid-market,South,Logistics,7
+C149,Mid-market,West,Food and beverage,7
+C150,Enterprise,South,Automotive,2
+C151,SME,West,Food and beverage,6
+C152,Integrator,North,Electronics,4
+C153,Enterprise,West,Automotive,6
+C154,SME,West,Automotive,10
+C155,Enterprise,North,Industrial manufacturing,1
+C156,SME,West,Food and beverage,10
+C157,Mid-market,North,Food and beverage,5
+C158,SME,West,Industrial manufacturing,8
+C159,SME,North,Food and beverage,5
+C160,SME,East,Industrial manufacturing,4
+C161,Enterprise,North,Automotive,8
+C162,Integrator,East,Logistics,7
+C163,Mid-market,West,Food and beverage,2
+C164,Enterprise,South,Automotive,8
+C165,SME,West,Logistics,8
+C166,Mid-market,West,Industrial manufacturing,4
+C167,SME,East,Automotive,10
+C168,SME,South,Automotive,7
+C169,Mid-market,South,Automotive,4
+C170,Integrator,North,Electronics,1
+C171,Mid-market,West,Automotive,7
+C172,Mid-market,North,Industrial manufacturing,3
+C173,Mid-market,South,Food and beverage,8
+C174,Integrator,South,Logistics,6
+C175,Enterprise,South,Industrial manufacturing,5
+C176,Enterprise,South,Industrial manufacturing,2
+C177,Mid-market,West,Food and beverage,8
+C178,Integrator,West,Automotive,2
+C179,Integrator,South,Automotive,5
+C180,SME,South,Industrial manufacturing,9

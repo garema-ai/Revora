@@ -1,0 +1,13 @@
+product_id,product_name,family,base_list_price_inr,base_transfer_price_inr,base_delivery_cost_inr
+R001,Arc welding robot,Welding,4200000,2500000,180000
+R002,Compact welding robot,Welding,2800000,1640000,110000
+R003,Collaborative robot 5 kg,Cobots,1600000,900000,65000
+R004,Collaborative robot 12 kg,Cobots,2400000,1350000,90000
+R005,Palletizing robot,Material handling,3600000,2110000,135000
+R006,Heavy payload robot,Material handling,5500000,3400000,210000
+R007,SCARA assembly robot,Assembly,1200000,650000,50000
+R008,High precision assembly robot,Assembly,2100000,1200000,75000
+R009,Delta picking robot,Picking,1850000,1030000,70000
+R010,Vision guided picking cell,Picking,3200000,1910000,120000
+R011,Robot controller,Accessories,420000,210000,20000
+R012,Safety integration kit,Accessories,280000,135000,12000
