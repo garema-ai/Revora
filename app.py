@@ -6,7 +6,11 @@ import plotly.graph_objects as go
 from analytics import load_data, prepare, fit_models, kpis, discount_table, segment_table, experiment, scenario, CR, BANDS
 
 st.set_page_config(page_title='Revora | Pricing Intelligence',page_icon='◈',layout='wide')
-st.markdown('''<style>.block-container{padding-top:2rem;max-width:1440px}[data-testid="stMetric"]{background:#f1f5f9;border:1px solid #dbe3ec;padding:16px;border-radius:10px}[data-testid="stMetric"] *{color:#15243a!important}</style>''',unsafe_allow_html=True)
+st.markdown('''<style>.block-container{padding-top:2rem;max-width:1440px}[data-testid="stMetric"]{background:#f1f5f9;border:1px solid #dbe3ec;padding:16px;border-radius:10px}[data-testid="stMetric"] *{color:#15243a!important}
+[data-testid="stMetricValue"]{font-size:1.7rem!important;line-height:1.35!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+[data-testid="stMetricValue"] > div{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere}
+[data-testid="stMetricLabel"] p{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+</style>''',unsafe_allow_html=True)
 BLUE='#2563eb'; TEAL='#0f9488'; AMBER='#ea7c32'
 
 def chart(fig):
@@ -27,8 +31,9 @@ with st.sidebar:
     st.caption('Independent portfolio project · Garema Dogra')
     st.caption('All data are synthetic. No ABB affiliation or internal data.')
 
-st.title(page)
-st.caption('REVORA / Industrial robotics pricing and profitability intelligence')
+st.title('REVORA')
+st.caption('Industrial robotics pricing intelligence and profitability analytics | Synthetic portfolio data')
+st.header(page)
 
 if page in ['Executive overview','Pricing intelligence']:
     a,b=st.columns(2)
@@ -37,8 +42,13 @@ if page in ['Executive overview','Pricing intelligence']:
     d=q[q.segment.isin(segments)&q.family.isin(families)]
     if d.empty: st.warning('Select at least one segment and product family.'); st.stop()
     k=kpis(d)
-    cols=st.columns(5)
-    for col,label,val in zip(cols,['Net sales','Gross profit','Gross margin','Price realization','Conversion'],[f"₹{k['sales']:,.2f} Cr",f"₹{k['profit']:,.2f} Cr",f"{k['margin']:.2f}%",f"{k['realization']:.2f}%",f"{k['conversion']:.2f}%"]): col.metric(label,val)
+    money_cols=st.columns(2)
+    money_cols[0].metric('Net sales (INR crore)',f"₹{k['sales']:,.2f}")
+    money_cols[1].metric('Gross profit (INR crore)',f"₹{k['profit']:,.2f}")
+    ratio_cols=st.columns(3)
+    ratio_cols[0].metric('Gross margin',f"{k['margin']:.2f}%")
+    ratio_cols[1].metric('Price realization',f"{k['realization']:.2f}%")
+    ratio_cols[2].metric('Conversion',f"{k['conversion']:.2f}%")
     if page=='Executive overview':
         monthly=d.groupby('period').agg(Revenue=('net_sales_inr','sum'),Profit=('gross_profit_inr','sum')).reset_index()
         monthly[['Revenue','Profit']]/=CR
